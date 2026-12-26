@@ -64,14 +64,14 @@ async function resolveImage(spec){
  try{stickersPromise??=get(STICKERS+'data/stickers.json').then(r=>r.json()).catch(e=>{stickersPromise=null;throw e});let idx=await stickersPromise;let match=idx.stickers.find(x=>x.scientificName.toLowerCase()===spec.scientific.toLowerCase());if(match)return {url:STICKERS+match.file,link:match.page,label:'AI illustration: Huashu Bird Sticker · CC BY 4.0'}}catch(e){}
  return null;
 }
-async function imageFor(spec,image,missing,credit){
+async function imageFor(spec,image,missing,featured=false){
  const token={};imageRequests.set(image,token);
- image.hidden=true;image.removeAttribute('src');missing.hidden=false;missing.textContent='Loading image…';if(credit)credit.hidden=true;
+ image.hidden=true;image.removeAttribute('src');missing.hidden=false;missing.textContent='Loading image…';
  const asset=await resolveImage(spec);if(imageRequests.get(image)!==token)return;
  if(!asset){missing.textContent='Image not available';return}
- image.alt=credit?spec.common+' reference image':'';
- image.onload=()=>{if(imageRequests.get(image)!==token)return;image.hidden=false;missing.hidden=true;if(credit){credit.href=asset.link;credit.textContent=asset.label;credit.hidden=false}};
- image.onerror=()=>{if(imageRequests.get(image)!==token)return;image.hidden=true;missing.hidden=false;missing.textContent='Image not available';if(credit)credit.hidden=true};
+ image.alt=featured?spec.common+' reference image':'';
+ image.onload=()=>{if(imageRequests.get(image)!==token)return;image.hidden=false;missing.hidden=true;};
+ image.onerror=()=>{if(imageRequests.get(image)!==token)return;image.hidden=true;missing.hidden=false;missing.textContent='Image not available';};
  image.src=asset.url;
 }
 function showCandidate(index,scroll=false){
@@ -82,7 +82,7 @@ function showCandidate(index,scroll=false){
  const cards=track.querySelectorAll('.candidate-card');cards.forEach((card,i)=>card.setAttribute('aria-pressed',String(i===index)));
  prev.disabled=index===0;next.disabled=index===selectedSpecies.length-1;
  if(scroll&&cards[index])cards[index].scrollIntoView({behavior:'smooth',block:'nearest',inline:'nearest'});
- void imageFor(spec,$('species-image'),$('missing-image'),$('image-credit'));
+ void imageFor(spec,$('species-image'),$('missing-image'),true);
 }
 prev.onclick=()=>showCandidate(activeIndex-1,true);next.onclick=()=>showCandidate(activeIndex+1,true);
 async function render(data){
