@@ -25,4 +25,6 @@ The pinned model was tested with actual downloaded licensed recordings using the
 - House sparrow / *Passer domesticus*: **0.5717** (correct; 11 windows).
 - Banded bullfrog (model name Asian Painted Frog) / *Kaloula pulchra*: **0.8655** (correct; 29 windows).
 - Quiet control: no matches (silence skipped).
-These are reference-clip results, not a measured accuracy rate. See tests/reference-results.json. To repeat on a machine with Node, curl and FFmpeg, run `bash tests/prepare.sh`. Browser decoding uses Web Audio instead of FFmpeg, so scores can vary slightly. End-to-end browser testing is still pending.
+These are reference-clip results, not a measured accuracy rate. See tests/reference-results.json. To repeat on a machine with Node, curl and FFmpeg, run `bash tests/prepare.sh`. Browser decoding uses Web Audio instead of FFmpeg, so scores can vary slightly. 
+
+Browser QA (Chrome, 26 Dec 2026): House Sparrow 57% plus one lower-scoring candidate, Banded Bullfrog / Asian Painted Frog 90%, each with verified image and attribution; generated silence returned no match. The Web Audio resampler produces slightly different scores than FFmpeg.
