@@ -94,7 +94,7 @@ async function render(data){
  valid.forEach((spec,index)=>{
   const li=document.createElement('li'),card=document.createElement('button');card.className='candidate-card';card.type='button';
   card.setAttribute('aria-label',spec.common+', '+Math.round(spec.score*100)+' percent model score');card.setAttribute('aria-pressed','false');
-  const thumb=document.createElement('span');thumb.className='candidate-thumb';const img=document.createElement('img');img.loading='lazy';const missing=document.createElement('span');thumb.append(img,missing);
+  const thumb=document.createElement('span');thumb.className='candidate-thumb';const img=document.createElement('img');img.loading='eager';img.decoding='async';const missing=document.createElement('span');thumb.append(img,missing);
   const name=document.createElement('span');name.className='candidate-name';name.textContent=spec.common;
   const score=document.createElement('span');score.className='candidate-score';score.textContent=Math.round(spec.score*100)+'%';
   card.append(thumb,name,score);li.append(card);track.append(li);card.onclick=()=>showCandidate(index);
