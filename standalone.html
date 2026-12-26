@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Wax Moth browser-based bird and frog call identification prototype."><title>Wax Moth · Listening to nature</title><style>:root{color-scheme:light;--paper:#f8f5ed;--ink:#263d37;--green:#17584e;--muted:#52675c;--line:#d5ded4;--gold:#cba04b;--panel:#fffdf7}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,sans-serif}header,footer{max-width:1160px;margin:auto;padding:24px 28px;display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.15em;color:var(--green)}.badge,.step,.eyebrow{font-size:11px;letter-spacing:.13em;font-weight:800;color:var(--green)}.badge{padding:7px 10px;border:1px solid var(--line);border-radius:3px}main{max-width:1160px;margin:auto;padding:38px 28px}.intro{max-width:780px;margin-bottom:32px}h1{font:600 clamp(48px,8vw,88px)/1 Georgia,serif;margin:16px 0}h2{font:600 28px Georgia,serif;margin:8px 0 24px}h3{font:600 33px Georgia,serif;margin:12px 0 4px}p{margin:0 0 12px}.intro p{color:var(--muted);max-width:650px;font-size:19px}.privacy{font-size:13px;color:var(--green)}.layout{display:grid;grid-template-columns: minmax(0, .8fr) minmax(0,1.2fr);gap:20px}.panel{padding:28px;background:var(--panel);border:1px solid var(--line);border-radius:12px;min-width:0}.step{border-bottom:2px solid var(--gold);padding-bottom:12px}.upload{text-align:center;display:flex;flex-direction:column;align-items:center;gap:7px;border:1px dashed #7b968c;border-radius:9px;padding:24px;margin:14px 0;color:var(--green);cursor:pointer}.upload:hover{background:#ebf1e8}.upload span{font-size:25px}.upload small{color:var(--muted);font-size:13px}.or{font-size:10px;letter-spacing:.12em;color:var(--muted);font-weight:800;margin-top:20px}.samples{display:grid;gap:8px;margin-bottom:18px}.samples button{padding:10px 13px;text-align:left;border:1px solid var(--line);background:#f7f8f1;display:flex;justify-content:space-between;border-radius:5px;color:var(--ink);font-size:15px;cursor:pointer}.samples button:hover,.samples button.active{border-color:var(--green);background:#e4eee6}.samples button span{font-size:12px;color:var(--muted)}.filename{font-size:13px;font-weight:700;overflow-wrap:anywhere}audio{width:100%;margin:6px 0}a{color:var(--green);text-decoration:underline;font-size:12px}button:focus-visible,label:focus-within{outline:2px solid var(--gold);outline-offset:3px}.primary{color:white;background:var(--green);width:100%;padding:15px 18px;border:0;border-radius:6px;font:700 16px system-ui;cursor:pointer;margin-top:16px}.primary:disabled{opacity:.45;cursor:default}#status{color:var(--muted);font-size:13px;margin-top:12px;min-height:22px;overflow-wrap:anywhere}progress{width:100%;accent-color:var(--green)}.empty{min-height:340px;background:#eef0e6;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;border-radius:8px;padding:20px;color:var(--muted)}.empty strong{margin:20px 0 6px;font-size:18px}.empty p{max-width:300px;font-size:14px}.specimen{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}.image-box{aspect-ratio:1/1;background:#edf0e5;border-radius:8px;display:grid;place-items:center;overflow:hidden;color:var(--muted);font-size:13px}.image-box img{max-width:100%;max-height:100%;object-fit:contain}.pill{font-size:11px;font-weight:800;color:var(--green);background:#e5eee4;padding:5px 8px;border-radius:4px}.score{margin:15px 0}.score strong{font:600 34px Georgia;color:var(--green)}.score span{display:block;color:var(--muted);font-size:12px}.caution{font-size:12px;color:var(--muted);margin-top:20px}h4{margin-bottom:6px}ul{list-style:none;padding:0;margin:0}li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}.note{margin-top:24px;padding:18px 0;color:var(--muted);font-size:13px}.note strong{color:var(--ink)}footer{border:0;border-top:1px solid var(--line);font-size:11px;letter-spacing:.06em;color:var(--muted)}[hidden]{display:none!important}@media(max-width:760px){header,footer{padding:16px;align-items:flex-start}.badge{font-size:9px;letter-spacing:.05em}main{padding:28px 16px}.layout{grid-template-columns:1fr}.panel{padding:20px}.empty{min-height:240px}.specimen{gap:12px}h3{font-size:26px}footer span{max-width:48%;text-align:right}}@media(max-width:350px){.specimen{grid-template-columns:1fr}}
+</style></head>
+<body><header><div class="brand"><svg width="39" height="39" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 24C4 27 2 10 5 6c7-1 14 7 15 11C21 13 28 5 35 6c3 4 1 21-15 18Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 17v16M10 28l-4 6m24-6 4 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>WAX MOTH</span></div><span class="badge">PHASE 01 · PROOF OF CONCEPT</span></header>
+<main><section class="intro"><div class="eyebrow">BIOACOUSTICS / LISTEN · IDENTIFY · REVEAL</div><h1>What’s calling?</h1><p>Explore the wildlife you hear. Upload an audio recording of a bird or frog, or try one of our reference recordings.</p><span class="privacy">● Audio analysis happens in your browser. Nothing is uploaded.</span></section>
+<div class="layout"><section class="panel input"><div class="step">01 / LISTEN</div><h2>Choose a recording</h2><label class="upload" for="file" tabindex="0" role="button"><span>↑</span><strong>Upload an audio file</strong><small>WAV, MP3 or OGG · up to 60 seconds</small></label><input id="file" type="file" accept="audio/*,.wav,.mp3,.ogg" hidden>
+<p class="or">OR TRY A REFERENCE RECORDING</p><div class="samples"><button data-sample="sparrow">House sparrow <span>Bird →</span></button><button data-sample="frog">Banded bullfrog <span>Frog →</span></button><button data-sample="quiet">Quiet control <span>Test →</span></button></div>
+<div id="selection" hidden><p id="filename" class="filename"></p><audio id="player" controls preload="metadata"></audio><a id="clip-credit" target="_blank" rel="noopener noreferrer"></a></div>
+<button id="analyze" class="primary" disabled>Identify sound →</button><p id="status" role="status" aria-live="polite">Choose a recording to begin.</p><progress id="progress" max="100" value="0" hidden></progress></section>
+<section class="panel result"><div class="step">02 / IDENTIFY + 03 / REVEAL</div><h2>Likely species</h2><div id="placeholder" class="empty"><svg viewBox="0 0 90 50" width="140" aria-hidden="true"><path stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" d="M2 25h6l4-12 6 25 6-18 5 8 6-21 6 37 6-24 5 9 5-15 5 23 5-10 5 3 5-18 6 14h6"/></svg><strong>Listening starts here</strong><p>Your results will appear after BirdNET analyses the recording.</p></div>
+<div id="detection" hidden><div class="specimen"><div id="image-box" class="image-box"><img id="species-image" alt="" hidden><span id="missing-image">Image not available</span></div><div class="species-info"><span id="group" class="pill"></span><h3 id="common"></h3><em id="scientific"></em><div class="score"><strong id="score"></strong><span>model score</span></div><a id="image-credit" href="#" target="_blank" rel="noopener noreferrer"></a></div></div><p class="caution">A model score is not a verified observation or calibrated probability.</p><h4>Other candidates</h4><ul id="candidates"></ul></div></section></div>
+<section class="note"><strong>About this prototype</strong><p>Uses BirdNET+ V3.0, a pretrained acoustic model. Only bird and amphibian predictions above the threshold are shown. The bird imagery is AI-generated, courtesy of Huashu Bird Sticker; the frog photo is a licensed reference. This is a demonstration, not a scientific survey.</p><a href="https://github.com/birdnet-team/birdnet-live-app" target="_blank" rel="noopener">BirdNET model source & licences</a> · <a href="https://github.com/alchaincyf/huashu-bird-sticker" target="_blank" rel="noopener">Illustration source</a></section></main>
+<footer>WAX MOTH / BROWSER PROTOTYPE <span>On-device acoustic identification · No microphone access in Phase 01</span></footer><script type="module">function createLocalEngine(){
+ let closed=false;
+ const engine={onmessage:null,onerror:null,postMessage(data){setTimeout(()=>{if(!closed)self.onmessage({data})},0)},terminate(){closed=true}};
+ const self={postMessage(data){if(!closed)engine.onmessage?.({data})}};
+ const MODEL='https://media.githubusercontent.com/media/birdnet-team/birdnet-live-app/c61c2ba5036d73f102cca9b54557184aee7dedab/assets/models/BirdNET%2B_V3.0_Global_10K_FP16_BNL.onnx';
+const EXPECTED='fa5611f56f8f84c0f36d6a40aed1e21e3abcf67340779dca084f4cccab8d1231';
+const ORT='https://cdn.jsdelivr.net/npm/onnxruntime-web@1.30.0/dist/';
+let ort, session;
+async function init(){
+ self.postMessage({type:'status',text:'Downloading BirdNET model (65 MB, first use)…'});
+ ort=await import(ORT+'ort.wasm.min.mjs');ort.env.wasm.wasmPaths=ORT;ort.env.wasm.numThreads=1;ort.env.wasm.proxy=false;ort.env.logLevel='error';
+ const response=await fetch(MODEL);if(!response.ok)throw new Error('Model download failed: '+response.status);
+ const bytes=await response.arrayBuffer();if(crypto.subtle){
+ const digest=[...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(b=>b.toString(16).padStart(2,'0')).join('');if(digest!==EXPECTED)throw new Error('Model checksum mismatch');}
+ self.postMessage({type:'status',text:'Preparing the acoustic model…'});
+ await new Promise(resolve=>setTimeout(resolve,16));
+ session=await ort.InferenceSession.create(new Uint8Array(bytes),{executionProviders:['wasm'],graphOptimizationLevel:'all'});
+}
+self.onmessage=async({data})=>{
+ try {
+ if(!session)await init();
+ self.postMessage({type:'status',text:'Analysing recording…'});
+ await new Promise(resolve=>setTimeout(resolve,16));
+ const audio=data.audio,chunk=96000,hop=48000, maxScores=new Float32Array(10064);
+ let count=0, active=0;
+ const windows=Math.max(1,Math.ceil((audio.length-chunk)/hop)+1);
+ for(let i=0;i<windows;i++){
+ const x=new Float32Array(chunk);x.set(audio.subarray(i*hop,i*hop+chunk));
+ let energy=0;for(const v of x)energy+=v*v; const rms=Math.sqrt(energy/chunk);
+ if(rms>0.00015){let result=await session.run({[session.inputNames[0]]:new ort.Tensor('float32',x,[1,chunk])},['predictions']);const scores=result.predictions.data;if(scores.length!==maxScores.length)throw new Error('Model and labels are incompatible');for(let k=0;k<scores.length;k++)if(Number.isFinite(scores[k])&&scores[k]>maxScores[k])maxScores[k]=scores[k];active++;}
+ count++;self.postMessage({type:'progress',count,total:windows});
+ await new Promise(resolve=>setTimeout(resolve,0));
+ }
+ self.postMessage({type:'result',scores:maxScores,active,total:windows},[maxScores.buffer]);
+ }catch(e){self.postMessage({type:'error',text:String(e.message||e)});}
+};
+
+ return engine;
+}
+const $=id=>document.getElementById(id);
+const LABELS='https://raw.githubusercontent.com/birdnet-team/birdnet-live-app/c61c2ba5036d73f102cca9b54557184aee7dedab/assets/models/BirdNET%2B_V3.0_Global_10K_FP16_BNL_Labels.csv';
+const STICKERS='https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@a425bee367d725fca97bf81b0dd25856dc1774cb/';
+const THRESHOLD=.35;
+const samples={
+ sparrow:{name:'House sparrow · reference recording',url:'https://upload.wikimedia.org/wikipedia/commons/0/01/House_Sparrow.ogg',credit:'Audio: Gypsypkd · public domain',fallback:'https://upload.wikimedia.org/wikipedia/commons/transcoded/0/01/House_Sparrow.ogg/House_Sparrow.ogg.mp3',source:'https://commons.wikimedia.org/wiki/File:House_Sparrow.ogg'},
+ frog:{name:'Banded bullfrog · reference recording',url:'https://upload.wikimedia.org/wikipedia/commons/c/c5/Banded_Bull_Frog_Call.ogg',credit:'Audio: Inspector · CC BY-SA 3.0',fallback:'https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c5/Banded_Bull_Frog_Call.ogg/Banded_Bull_Frog_Call.ogg.mp3',source:'https://commons.wikimedia.org/wiki/File:Banded_Bull_Frog_Call.ogg'},
+ quiet:{name:'Quiet control · synthetic digital silence',credit:'Generated silence · negative control'}
+};
+let choice,worker,busy=false,labelsPromise,stickersPromise,objectUrl;
+function status(t){$('status').textContent=t}
+function select(c){if(busy)return;choice=c;$('selection').hidden=false;$('filename').textContent=c.name;$('clip-credit').textContent=c.credit||'';$('clip-credit').href=c.source||'#';$('clip-credit').hidden=!c.source;$('player').src=c.url||'';$('player').hidden=!c.url;$('analyze').disabled=false;$('detection').hidden=true;$('placeholder').hidden=false;$('placeholder').querySelector('strong').textContent='Ready to listen';$('placeholder').querySelector('p').textContent='Select Identify sound to run the model.';status('Recording selected.');}
+document.querySelector('.upload').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();if(!busy)$('file').click()}};
+document.querySelectorAll('[data-sample]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-sample]').forEach(x=>x.classList.toggle('active',x===b));select(samples[b.dataset.sample])});
+$('file').onchange=e=>{let file=e.target.files[0];if(!file||busy)return;if(file.size>50*1024*1024){status('File too large. Choose a recording under 50 MB.');return}if(objectUrl)URL.revokeObjectURL(objectUrl);objectUrl=URL.createObjectURL(file);document.querySelectorAll('[data-sample]').forEach(x=>x.classList.remove('active'));select({name:file.name,file,url:objectUrl});};
+async function get(url){const r=await fetch(url);if(!r.ok)throw new Error('Could not load '+url.split('/').pop()+' ('+r.status+')');return r}
+async function loadLabels(){const s=await (await get(LABELS)).text();const rows=s.trim().split(/\r?\n/).slice(1).map(x=>{let [index,id,scientific,common,group]=x.split(';');return {index:+index,id,scientific,common,group}});if(rows.length!==10064||rows.some((r,i)=>r.index!==i))throw new Error('Label count mismatch');return rows}
+async function decode(c){
+ if(c===samples.quiet)return new Float32Array(96000);
+ const data=c.file?await c.file.arrayBuffer():await (await get(c.url)).arrayBuffer();
+ const AudioCtx=window.AudioContext||window.webkitAudioContext;const ac=new AudioCtx();let decoded;
+ try{try{decoded=await ac.decodeAudioData(data)}catch(e){if(!c.fallback)throw e;decoded=await ac.decodeAudioData(await (await get(c.fallback)).arrayBuffer());$('player').src=c.fallback;status('Using compatible MP3 reference audio…')}}finally{await ac.close().catch(()=>{})}
+ if(decoded.duration>60)throw new Error('Please choose a recording of 60 seconds or less.');
+ const mono=new Float32Array(decoded.length);for(let ch=0;ch<decoded.numberOfChannels;ch++){const a=decoded.getChannelData(ch);for(let i=0;i<a.length;i++)mono[i]+=a[i]/decoded.numberOfChannels;}
+ const size=Math.max(1,Math.round(mono.length*32000/decoded.sampleRate)),ac2=new OfflineAudioContext(1,size,32000),buf=ac2.createBuffer(1,mono.length,decoded.sampleRate);buf.copyToChannel(mono,0);const src=ac2.createBufferSource();src.buffer=buf;src.connect(ac2.destination);src.start();return (await ac2.startRendering()).getChannelData(0);
+}
+function resetUI(done){busy=!done;$('analyze').disabled=!done;$('file').disabled=!done;document.querySelectorAll('[data-sample]').forEach(b=>b.disabled=!done);$('progress').hidden=done;}
+function noMatch(){ $('detection').hidden=true;$('placeholder').hidden=false;$('placeholder').querySelector('strong').textContent='No confident bird or frog match';$('placeholder').querySelector('p').textContent='Try a clear recording, closer to the calling animal. No species has been assigned.';status('Analysis complete. No candidate met the score threshold.');}
+async function imageFor(spec){
+ let image=$('species-image'),credit=$('image-credit'),missing=$('missing-image');
+ image.hidden=true;missing.hidden=false;missing.textContent='Image not available';credit.hidden=true;
+ let url,link,label;
+ if(spec.scientific==='Kaloula pulchra'){url='https://upload.wikimedia.org/wikipedia/commons/6/63/Kaloula_pulchra_1.jpg';link='https://commons.wikimedia.org/wiki/File:Kaloula_pulchra_1.jpg';label='Photo: HAH · CC BY 2.5';}
+ else if(spec.group==='Aves'){try{stickersPromise??=get(STICKERS+'data/stickers.json').then(r=>r.json()).catch(e=>{stickersPromise=null;throw e});let idx=await stickersPromise;let match=idx.stickers.find(x=>x.scientificName.toLowerCase()===spec.scientific.toLowerCase());if(match){url=STICKERS+match.file;link=match.page;label='AI illustration: Huashu Bird Sticker · CC BY 4.0'}}catch(e){}}
+ if(url){image.alt=spec.common+' reference image';image.onload=()=>{image.hidden=false;missing.hidden=true;credit.href=link;credit.textContent=label;credit.hidden=false};image.onerror=()=>{image.hidden=true;missing.hidden=false;credit.hidden=true};image.src=url;}
+}
+async function render(data){
+ const labels=await labelsPromise;
+ const valid=labels.filter(l=>['Aves','Amphibia'].includes(l.group)).map(l=>({...l,score:data.scores[l.index]})).filter(l=>Number.isFinite(l.score)&&l.score>=THRESHOLD).sort((a,b)=>b.score-a.score);
+ if(!valid.length){noMatch();return}
+ let top=valid[0];$('placeholder').hidden=true;$('detection').hidden=false;$('group').textContent=top.group==='Aves'?'BIRD':'AMPHIBIAN';$('common').textContent=top.common;$('scientific').textContent=top.scientific;$('score').textContent=Math.round(top.score*100)+'%';
+ $('candidates').replaceChildren();for(let c of valid.slice(1,5)){let li=document.createElement('li'),n=document.createElement('span'),s=document.createElement('strong');n.textContent=c.common;s.textContent=Math.round(c.score*100)+'%';li.append(n,s);$('candidates').append(li)}if(valid.length===1){let li=document.createElement('li');li.textContent='No other candidate reached the threshold.';$('candidates').append(li);}status('Analysis complete · '+data.active+' sound windows analysed.');await imageFor(top);
+}
+$('analyze').onclick=async()=>{
+ if(!choice||busy)return;
+ resetUI(false);$('progress').value=0;$('detection').hidden=true;$('placeholder').hidden=false;status('Preparing audio…');
+ try{
+ labelsPromise??=loadLabels().catch(e=>{labelsPromise=null;throw e});await labelsPromise;
+ const audio=await decode(choice);if(!audio.some(v=>Math.abs(v)>0.00015)){noMatch();resetUI(true);return;}worker??=createLocalEngine();
+ worker.onmessage=async({data})=>{if(data.type==='status')status(data.text);if(data.type==='progress'){status('Analysing recording · '+data.count+' of '+data.total+' windows');$('progress').value=100*data.count/data.total}if(data.type==='error'){status('Analysis failed: '+data.text);worker.terminate();worker=null;resetUI(true)}if(data.type==='result'){try{await render(data)}catch(e){status('Result error: '+e.message)}finally{resetUI(true)}}};
+ worker.onerror=e=>{status('Model could not run: '+(e.message||'Browser runtime could not start. Try Chrome over localhost.'));worker.terminate();worker=null;resetUI(true)};
+ worker.postMessage({audio},[audio.buffer]);
+ }catch(e){status('Unable to analyse: '+e.message);resetUI(true)}
+};
+</script></body></html>
