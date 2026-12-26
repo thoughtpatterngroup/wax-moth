@@ -33,3 +33,6 @@ footer{border-top:1px solid var(--rule);font-size:10px;line-height:1.8;color:var
 .brand{gap:0}.layout{padding-top:22px}.input{padding-top:26px}.panel h2{margin-top:0}.result{min-height:0}.note-heading strong{margin:0}.intro h1{margin-top:0}
 @media(max-width:900px){.input{padding-top:22px}}
 @media(max-width:700px){.layout{padding-top:10px}.input{padding-top:0}.intro h1{margin-top:0}}
+
+/* Show the species illustration directly on the result panel. */
+.result #detection .image-box{background:transparent}
