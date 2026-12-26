@@ -1,10 +1,11 @@
 # Wax Moth — Phase 1
 A browser-only bioacoustics proof of concept for birds and frogs. No backend, microphone access, API key, or recording upload. Initial use downloads BirdNET+ V3.0 (65 MB), ONNX Runtime Web, and labels; illustrations and reference audio are loaded from public licensed sources. The audio itself remains in memory on the device. Results are candidate species, not verified observations. The first test uses 3-second mono 32 kHz windows with 1.5-second overlap, max score per class and a 0.35 threshold; exact digital silence and very quiet chunks are skipped. Desktop-first, responsive. Not ready for field deployment.
 
-## Run locally
+## Downloaded HTML
+`standalone.html` uses the same model but runs directly in the page rather than creating a module worker, which may fail when opened as a local file. Download and open it in Chrome. The first model download is automatic; allow time to initialise. The standalone recognition path was tested in Chrome with an opaque-origin sandbox that simulates local-file access, but actual file:// opening on the user's Mac has not yet been verified. If local opening fails, use the local HTTP server below.\n\n## Run locally
 From the repository root:
 ```sh
-python3 -m http.server 8000
+python3 -m http.server 8000 --bind 127.0.0.1
 ```
 Open http://localhost:8000. GitHub Pages can serve these same files directly if publishing is approved. The repository is private until the owner decides to share.
 
