@@ -1,0 +1,38 @@
+[
+  {
+    "sample": "house-sparrow.ogg",
+    "windows": 11,
+    "active": 11,
+    "candidates": [
+      {
+        "i": 6732,
+        "id": "BN07155",
+        "scientific": "Passer domesticus",
+        "common": "House Sparrow",
+        "group": "Aves",
+        "score": 0.5717483162879944
+      }
+    ]
+  },
+  {
+    "sample": "banded-bullfrog.ogg",
+    "windows": 29,
+    "active": 29,
+    "candidates": [
+      {
+        "i": 4775,
+        "id": "BN23108",
+        "scientific": "Kaloula pulchra",
+        "common": "Asian Painted Frog",
+        "group": "Amphibia",
+        "score": 0.8654594421386719
+      }
+    ]
+  },
+  {
+    "sample": "quiet",
+    "windows": 1,
+    "active": 0,
+    "candidates": []
+  }
+]
